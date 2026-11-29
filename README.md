@@ -1,20 +1,20 @@
 # Travel App
 
-A modern, cross-platform mobile application built with **Flutter** and **Dart** designed to simplify trip planning and destination discovery. The application features an intuitive, visually engaging interface that enables users to explore travel destinations, view detailed itineraries, and manage bookings seamlessly.
+A modern, cross-platform mobile application built with **Flutter** and **Dart** designed to help users discover, filter, and choose ideal seasonal trips. The application categorizes journeys into **Summer** and **Winter** destinations, provides dynamic category filtering, and recommends suitable trips tailored to user preferences through a clean, engaging interface.
 
 ## Key Features
 
-- **Destination Discovery:** Browse curated travel destinations with high-resolution imagery, descriptions, and ratings.
-- **Interactive Trip Details:** View comprehensive information including pricing, duration, highlights, and travel schedules.
-- **Search & Filtering:** Quickly filter destinations by category, budget, or popularity.
-- **Modern & Responsive UI:** Clean layouts, smooth page transitions, and custom reusable widgets tailored for various mobile screen sizes.
-- **Clean Architecture:** Organized project structure separating UI components, data models, and business logic for scalability.
+- **Seasonal Trip Classification:** Organizes travel destinations into **Summer** and **Winter** categories to help users pick trips suited to the time of year.
+- **Dynamic Category Filtering:** Allows users to filter trips seamlessly across different travel categories (such as adventure, relaxation, family, or seasonal highlights).
+- **Smart Trip Recommendations:** Suggests suitable trips based on selected preferences and categories to simplify decision-making.
+- **Detailed Trip Overview:** Displays high-resolution destination imagery, trip duration, key activities, and structured itineraries.
+- **Modern & Responsive UI:** Built with reusable custom Flutter widgets and smooth navigation adaptable to various mobile screen sizes.
 
 ## Technologies Used
 
 - **Framework:** Flutter
 - **Language:** Dart
-- **UI Components:** Material Design, Custom Widgets
+- **Core Concepts:** Dynamic Filtering Logic, Recommendation Filtering, Custom Reusable Widgets, State Management
 - **Tools:** VS Code / Android Studio, Git & GitHub
 
 ## Getting Started
